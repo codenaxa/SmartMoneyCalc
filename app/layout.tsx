@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://smartmoney-calc.vercel.app'),
+  metadataBase: new URL('https://smartmoneycalc.codenaxa.in'),
   title: {
     default: "SmartMoney Calc - Free Financial Calculators",
     template: "%s | SmartMoney Calc",
@@ -32,9 +32,9 @@ export const metadata: Metadata = {
     "finance tools India",
     "SmartMoney Calc"
   ],
-  authors: [{ name: "CodeNaxa", url: "https://codenaxa.web.app" }],
-  creator: "CodeNaxa",
-  publisher: "CodeNaxa",
+  authors: [{ name: "codenaxa", url: "https://codenaxa.in" }],
+  creator: "codenaxa",
+  publisher: "codenaxa",
   icons: {
     icon: '/icon.svg',
   },
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "SmartMoney Calc - Comprehensive Financial Tools",
     description: "Calculate GST, SIP returns, Income Tax liabilities, Salary breakdowns, and Loan EMIs instantly. Start planning your financial future today.",
-    url: "https://smartmoney-calc.vercel.app",
+    url: "https://smartmoneycalc.codenaxa.in",
     siteName: "SmartMoney Calc",
     locale: "en_IN",
     type: "website",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "SmartMoney Calc - Financial Tools for Everyone",
     description: "Calculate GST, SIP, Income Tax, and Loans instantly with SmartMoney Calc.",
-    creator: "@smartmoneycalc",
+    creator: "@codenaxa",
   },
   robots: {
     index: true,
