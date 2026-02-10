@@ -13,7 +13,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://smartmoneycalc.codenaxa.in'),
+  metadataBase: new URL("https://smartmoneycalc.codenaxa.in"),
+
+  alternates: {
+    canonical: "/",
+  },
+
   title: {
     default: "SmartMoney Calc - Free Financial Calculators",
     template: "%s | SmartMoney Calc",
